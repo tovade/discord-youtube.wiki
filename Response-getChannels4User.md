@@ -1,0 +1,25 @@
+## ⬅️ [**GO Back**](https://github.com/tovade/discord-youtube/wiki/Responses)
+
+# Method:
+
+> ```js
+> YTP.getChannels4User(DiscordGuildID, DiscordUser);
+> ```
+
+---
+
+> _Returns:_ **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) <{DB-ChannelData-[OBJECT](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)}>**
+
+---
+
+```js
+{
+    YTchannel: 'https://youtube.com/c/tovade',
+    DiscordGuild: '814525315367698442',
+    DiscordChannel: '859790431645466624',
+    DiscordUser: '442355791412854784',
+    oldvid: 'dKOLavT1pJ0',
+    alrsent: [ 'dKOLavT1pJ0' ],
+    message: '<@{discorduser}> Posted: **{videotitle}**, as \`{videoauthorname}\`\n{videourl}'
+}
+```

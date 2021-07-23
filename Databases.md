@@ -1,0 +1,49 @@
+### **This is powered by the Database module, which we use!**
+
+### Credits too: [JOSH](https://josh.evie.dev/)
+
+### > [Click here to see the Providers information](https://josh.evie.dev/providers/about)
+
+### JSON, provider | DEFAULT (not needed to define it, but you can
+
+```js
+const YoutubePoster = require("discord-youtube");
+//Create a Client with OPTIONS
+client.on("ready", () => {
+  const options = {
+    loop_delays_in_min: 5, //don't go under 0!
+    defaults: {
+      Notification:
+        "<@{discorduser}> Posted: **{videotitle}**, as `{videoauthorname}`\n{videourl}",
+    },
+    provider: JoshJSON,
+    providerOptions: {},
+  };
+  client.YTP = new YoutubePoster(client, options);
+});
+```
+
+# MongoDb, provider
+
+> npm i @joshdb/core @joshdb/mongo
+
+```js
+const YoutubePoster = require("discord-youtube");
+const JoshMongo = require("@joshdb/mongo");
+//Create a Client with OPTIONS
+client.on("ready", () => {
+  const options = {
+    loop_delays_in_min: 5, //don't go under 0!
+    defaults: {
+      Notification:
+        "<@{discorduser}> Posted: **{videotitle}**, as `{videoauthorname}`\n{videourl}",
+    },
+    provider: JoshMongo,
+    providerOptions: {
+      collection: "YoutubePoster",
+      url: "mongodb://localhost",
+    },
+  };
+  client.YTP = new YoutubePoster(client, options);
+});
+```

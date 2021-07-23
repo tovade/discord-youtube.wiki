@@ -21,9 +21,9 @@ client.YTP.<Method>(<Options>); //returns -> Promise -> <OBJECT/ARRAY -- CHANNEL
 
 ---
 
-# 🗂 **For more help view [Documentation](https://github.com/Tomato6966/discord-youtube/wiki)**
+# 🗂 **For more help view [Documentation](https://github.com/tovade/discord-youtube/wiki)**
 
-# [🧾 See the **Table of Content**, before you START!](https://github.com/Tomato6966/discord-youtube/wiki/🧾-Table-of-Content)
+# [🧾 See the **Table of Content**, before you START!](https://github.com/tovade/discord-youtube/wiki/🧾-Table-of-Content)
 
 ---
 
