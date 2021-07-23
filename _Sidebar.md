@@ -3,7 +3,8 @@
   - [Installation](https://github.com/tovade/discord-youtube/wiki/Installation)
   - [Options](https://github.com/tovade/discord-youtube/wiki/Options)
   - [Databases](https://github.com/tovade/discord-youtube/wiki/Databases)
-  - [**🧾 Table of Content**](https://github.com/tovade/discord-youtube/wiki/🧾-Table-of-Content)
+
+- [**🧾 Table of Content**](https://github.com/tovade/discord-youtube/wiki/🧾-Table-of-Content)
 
   - [**Methods**](https://github.com/tovade/discord-youtube/wiki/Methods)
 
