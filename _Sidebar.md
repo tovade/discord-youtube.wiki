@@ -1,11 +1,9 @@
-- [****HOME****](https://github.com/tovade/discord-youtube/wiki)
+- [\***\*HOME\*\***](https://github.com/tovade/discord-youtube/wiki)
 
   - [Installation](https://github.com/tovade/discord-youtube/wiki/Installation)
   - [Options](https://github.com/tovade/discord-youtube/wiki/Options)
-  - [~~Databases~~ (not supported in v3)](https://github.com/tovade/discord-youtube/wiki/Databases)
-  - [**Access the Database**](https://github.com/tovade/discord-youtube/wiki/Access-the-Database)
-
-- [**🧾 Table of Content**](https://github.com/tovade/discord-youtube/wiki/🧾-Table-of-Content)
+  - [Databases](https://github.com/tovade/discord-youtube/wiki/Databases)
+  - [**🧾 Table of Content**](https://github.com/tovade/discord-youtube/wiki/🧾-Table-of-Content)
 
   - [**Methods**](https://github.com/tovade/discord-youtube/wiki/Methods)
 
